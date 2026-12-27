@@ -1,0 +1,19 @@
+{
+  "name": "onlinejobs-ph-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Pay-Per-Event Apify Actor for scraping public remote job postings from OnlineJobs.ph (Philippines).",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/run.test.js",
+    "dry-run": "INPUT_JSON='{\"keyword\":\"developer\",\"maxItems\":5,\"includeFullDescription\":true}' node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0",
+    "cheerio": "^1.0.0"
+  }
+}

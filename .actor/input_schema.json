@@ -1,0 +1,49 @@
+{
+  "title": "OnlineJobs.ph Remote Jobs Scraper Input",
+  "description": "Search and extract public remote job postings from OnlineJobs.ph (Philippines) by keyword and employment type.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Search keyword",
+      "type": "string",
+      "description": "Job title, role, or skill keyword to search on OnlineJobs.ph (for example: 'video editor', 'virtual assistant', 'full stack developer'). Leave empty to scrape the latest jobs across all categories.",
+      "editor": "textfield",
+      "prefill": "virtual assistant"
+    },
+    "employmentTypes": {
+      "title": "Employment types",
+      "type": "array",
+      "description": "Filter jobs by employment type. Leave all selected to include Full Time, Part Time, and Gig postings.",
+      "editor": "select",
+      "default": ["fullTime", "partTime", "gig"],
+      "items": {
+        "type": "string",
+        "enum": ["fullTime", "partTime", "gig"],
+        "enumTitles": ["Full Time", "Part Time", "Gig / Freelance"]
+      }
+    },
+    "maxItems": {
+      "title": "Maximum jobs to extract",
+      "type": "integer",
+      "description": "Maximum number of job listings to return. Each extracted job triggers one 'result-item' Pay-Per-Event charge.",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "includeFullDescription": {
+      "title": "Include full job descriptions",
+      "type": "boolean",
+      "description": "When enabled, opens each job detail page to extract the complete job description, hours per week, and updated date. Slightly slower than listing-only extraction.",
+      "default": false
+    },
+    "requestDelayMs": {
+      "title": "Delay between requests (ms)",
+      "type": "integer",
+      "description": "Polite pause in milliseconds between HTTP requests to OnlineJobs.ph.",
+      "default": 250,
+      "minimum": 0,
+      "maximum": 5000
+    }
+  }
+}

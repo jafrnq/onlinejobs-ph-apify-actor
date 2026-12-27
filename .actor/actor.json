@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "onlinejobs-ph-scraper",
+  "title": "OnlineJobs.ph Remote Jobs Scraper (Philippines)",
+  "description": "Extract real-time remote job listings, salaries, skills, employment types, and full descriptions from OnlineJobs.ph, the largest Philippine remote talent job board. Pay-Per-Event pricing built for AI agents, MCP workflows, recruiters, and market research.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

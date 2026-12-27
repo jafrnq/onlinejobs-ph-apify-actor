@@ -1,0 +1,13 @@
+{
+  "actor-start": {
+    "eventTitle": "Actor start",
+    "eventDescription": "Flat fee charged once when a scraping run starts.",
+    "eventPriceUsd": 0.005
+  },
+  "result-item": {
+    "eventTitle": "Scraped job listing",
+    "eventDescription": "Charged per validated OnlineJobs.ph job listing pushed to the dataset ($2.00 per 1,000 jobs).",
+    "eventPriceUsd": 0.002,
+    "isPrimary": true
+  }
+}

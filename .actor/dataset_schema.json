@@ -1,0 +1,34 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "OnlineJobs.ph Jobs Overview",
+      "transformation": {
+        "fields": [
+          "jobId",
+          "title",
+          "employmentType",
+          "salary",
+          "hoursPerWeek",
+          "skills",
+          "postedAt",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "jobId": { "label": "Job ID", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "employmentType": { "label": "Type", "format": "text" },
+          "salary": { "label": "Salary", "format": "text" },
+          "hoursPerWeek": { "label": "Hours/Week", "format": "text" },
+          "skills": { "label": "Skills", "format": "array" },
+          "postedAt": { "label": "Posted (UTC)", "format": "date" },
+          "url": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}
