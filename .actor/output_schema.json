@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "OnlineJobs.ph Scraped Jobs Output",
+  "properties": {
+    "jobs": {
+      "type": "string",
+      "title": "Scraped Job Listings",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
